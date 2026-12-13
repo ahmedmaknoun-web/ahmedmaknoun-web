@@ -1,0 +1,22 @@
+# Hi, I'm Jackal001 👋
+
+STI student from Tunisia building for the web — and learning in public.
+
+**Portfolio:** https://jackal001-web.github.io/
+
+### What I do
+- 🌐 Web development — HTML · CSS · JavaScript
+- 🐍 Python & databases
+- 🎬 Animation & video editing
+- 🗣️ Arabic · French · English
+
+### Featured project
+**[Café Al-Asala — Landing Page](https://jackal001-web.github.io/cafe-landing-page/)**
+Autoplay promo video, menu with prices, gallery, booking, animations, and Arabic / English / French switcher.
+[Code](https://github.com/jackal001-web/cafe-landing-page)
+
+### Currently
+Publishing new sample projects to grow this page — landing pages, interactive JavaScript pieces, and short promo videos.
+
+---
+*Built and maintained with the help of beru.*
