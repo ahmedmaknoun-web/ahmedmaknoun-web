@@ -1,10 +1,49 @@
-# Hi, I'm Ahmed
+<img src="banner.png" alt="Ahmed Maknoun — STI student in Tunisia" width="100%">
 
-I'm an STI student from Tunisia. I like making small websites and games, and right now I'm learning more about Python and databases.
+<p align="center">
+  <a href="https://ahmedmaknoun-web.github.io/"><img src="https://img.shields.io/badge/🌐_Portfolio-ahmedmaknoun--web.github.io-0f766e?style=for-the-badge" alt="Portfolio"></a>
+  <img src="https://img.shields.io/badge/📍_Tunisia-STI_student-1e3a5f?style=for-the-badge" alt="Tunisia">
+  <img src="https://img.shields.io/badge/🗣_Arabic_·_Français_·_English-334155?style=for-the-badge" alt="Arabic, French, English">
+</p>
 
-My portfolio is here: https://ahmedmaknoun-web.github.io/
+<p align="center"><b>STI student in Tunisia making small websites — learning Python and databases, and also doing animation &amp; video editing.</b></p>
 
-### Some projects I've made
+## 🛠 My toolbox
 
-- **[Café landing page](https://github.com/ahmedmaknoun-web/cafe-landing-page)** — a page for a café with a menu, photos, and a booking section, in Arabic, English, and French. ([live site](https://ahmedmaknoun-web.github.io/cafe-landing-page/))
-- **[Chess game](https://github.com/ahmedmaknoun-web/chess-game)** — chess in the browser, against the computer or with a friend. ([live site](https://ahmedmaknoun-web.github.io/chess-game/))
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Git_·_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Git and GitHub">
+  <img src="https://img.shields.io/badge/Databases-0f766e?style=for-the-badge" alt="Databases">
+</p>
+
+## 🚀 Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://ahmedmaknoun-web.github.io/cafe-landing-page/"><img src="cafe-card.png" alt="Café Al-Asala — Landing Page" width="100%"></a>
+      <h3>☕ Café Al-Asala — Landing Page</h3>
+      <p>Menu, prices and booking for a café, in Arabic, English and French.</p>
+      <p><a href="https://ahmedmaknoun-web.github.io/cafe-landing-page/"><b>▶ Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/ahmedmaknoun-web/cafe-landing-page">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://ahmedmaknoun-web.github.io/chess-game/"><img src="chess-card.png" alt="Chess in the Browser" width="100%"></a>
+      <h3>♞ Chess in the Browser</h3>
+      <p>A full chess game — play against the computer or with a friend, in Arabic or English.</p>
+      <p><a href="https://ahmedmaknoun-web.github.io/chess-game/"><b>▶ Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/ahmedmaknoun-web/chess-game">Code</a></p>
+    </td>
+  </tr>
+</table>
+
+## 💼 What I can build for you
+
+- ☕ **Landing pages** for cafés, restaurants and shops — menu, prices, photos, booking
+- 🏪 **Small business websites** — clean, fast, and working on phones
+- 🎬 **Short promo animation &amp; video editing** for social media
+
+---
+
+<p align="center">👉 See everything in one place: <a href="https://ahmedmaknoun-web.github.io/"><b>ahmedmaknoun-web.github.io</b></a></p>
