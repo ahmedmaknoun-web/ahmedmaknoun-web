@@ -36,6 +36,14 @@
       <p><a href="https://ahmedmaknoun-web.github.io/chess-game/"><b>▶ Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/ahmedmaknoun-web/chess-game">Code</a></p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/ahmedmaknoun-web/smart-voice-earring"><img src="earring-card.png" alt="Smart Voice Earring" width="100%"></a>
+      <h3>💎 Smart Voice Earring</h3>
+      <p>An 8mm ear ruby speaker with a lip stud microphone and a phone voice assistant prototype — wake word, voiceprint and code included.</p>
+      <p><a href="https://github.com/ahmedmaknoun-web/smart-voice-earring"><b>▶ View project</b></a></p>
+    </td>
+  </tr>
 </table>
 
 ## 💼 What I can build for you
