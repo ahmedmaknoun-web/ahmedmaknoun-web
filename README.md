@@ -1,12 +1,12 @@
-<img src="banner.png" alt="Ahmed Maknoun — STI student in Tunisia" width="100%">
+<img src="banner.png" alt="Ahmed Maknoun — Tunisian student" width="100%">
 
 <p align="center">
   <a href="https://ahmedmaknoun-web.github.io/"><img src="https://img.shields.io/badge/🌐_Portfolio-ahmedmaknoun--web.github.io-0f766e?style=for-the-badge" alt="Portfolio"></a>
-  <img src="https://img.shields.io/badge/📍_Tunisia-STI_student-1e3a5f?style=for-the-badge" alt="Tunisia">
+  <img src="https://img.shields.io/badge/📍_Tunisia-Tunisian_student-1e3a5f?style=for-the-badge" alt="Tunisia">
   <img src="https://img.shields.io/badge/🗣_Arabic_·_Français_·_English-334155?style=for-the-badge" alt="Arabic, French, English">
 </p>
 
-<p align="center"><b>STI student in Tunisia making small websites — learning Python and databases, and also doing animation &amp; video editing.</b></p>
+<p align="center"><b>Tunisian student building websites and AI voice systems with Python — also doing animation &amp; video editing.</b></p>
 
 ## 🛠 My toolbox
 
@@ -17,6 +17,8 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Git_·_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Git and GitHub">
   <img src="https://img.shields.io/badge/Databases-0f766e?style=for-the-badge" alt="Databases">
+  <img src="https://img.shields.io/badge/AI_Systems-7c3aed?style=for-the-badge" alt="AI Systems">
+  <img src="https://img.shields.io/badge/Animation_·_Video_Editing-db2777?style=for-the-badge" alt="Animation and Video Editing">
 </p>
 
 ## 🚀 Featured projects
@@ -51,7 +53,8 @@
 - ☕ **Landing pages** for cafés, restaurants and shops — menu, prices, photos, booking
 - 🏪 **Small business websites** — clean, fast, and working on phones
 - 🎬 **Short promo animation &amp; video editing** for social media
+- 🤖 **AI voice systems** — wake word, voiceprint and voice assistant prototypes in Python
 
 ---
 
-<p align="center">👉 See everything in one place: <a href="https://ahmedmaknoun-web.github.io/"><b>ahmedmaknoun-web.github.io</b></a></p>
+<p align="center">👉 Portfolio: <a href="https://ahmedmaknoun-web.github.io/"><b>ahmedmaknoun-web.github.io</b></a> &nbsp;·&nbsp; 💼 Freelance: <a href="https://khamsat.com/user/maknoun_ahmed3"><b>Khamsat</b></a></p>
