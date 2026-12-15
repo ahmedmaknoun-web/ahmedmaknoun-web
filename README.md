@@ -39,14 +39,13 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/ahmedmaknoun-web/smart-voice-earring"><img src="earring-card.png" alt="Smart Voice Earring" width="100%"></a>
       <h3>💎 Smart Voice Earring</h3>
       <p>An 8mm ear ruby speaker with a lip stud microphone and a phone voice assistant prototype — wake word, voiceprint and code included.</p>
       <p><a href="https://github.com/ahmedmaknoun-web/smart-voice-earring"><b>▶ View project</b></a></p>
     </td>
-  </tr>
-</table>
+  <td width="50%" valign="top"><a href="https://ahmedmaknoun-web.github.io/shopify-sports-store/"><img src="sports-card.svg" alt="APEX Sports - Shopify-style sports store" width="100%"></a><h3>🏃 APEX Sports — Shopify Sports Store</h3><p>A Shopify-style sports store demo with product browsing, cart, and checkout.</p><p><a href="https://ahmedmaknoun-web.github.io/shopify-sports-store/"><b>▶ Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/ahmedmaknoun-web/shopify-sports-store">Code</a></p></td></tr></table>
 
 ## 💼 What I can build for you
 
