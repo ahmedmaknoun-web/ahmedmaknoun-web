@@ -32,10 +32,10 @@
       <p><a href="https://ahmedmaknoun-web.github.io/cafe-landing-page/"><b>▶ Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/ahmedmaknoun-web/cafe-landing-page">Code</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://ahmedmaknoun-web.github.io/chess-game/"><img src="chess-card.png" alt="Chess in the Browser" width="100%"></a>
-      <h3>♞ Chess in the Browser</h3>
-      <p>A full chess game — play against the computer or with a friend, in Arabic or English.</p>
-      <p><a href="https://ahmedmaknoun-web.github.io/chess-game/"><b>▶ Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/ahmedmaknoun-web/radar-capture-demo">Code</a></p>
+      <a href="https://github.com/ahmedmaknoun-web/radar-capture-demo"><img src="https://opengraph.githubassets.com/1/ahmedmaknoun-web/radar-capture-demo" alt="Radar Capture Demo" width="100%"></a>
+      <h3>📡 Radar Capture Demo</h3>
+      <p>A radar capture demo — capturing and presenting radar-style data in a clean, interactive demo.</p>
+      <p><a href="https://github.com/ahmedmaknoun-web/radar-capture-demo"><b>View on GitHub</b></a></p>
     </td>
   </tr>
   <tr>
@@ -45,7 +45,7 @@
       <p>An 8mm ear ruby speaker with a lip stud microphone and a phone voice assistant prototype — wake word, voiceprint and code included.</p>
       <p><a href="https://github.com/ahmedmaknoun-web/smart-voice-earring"><b>▶ View project</b></a></p>
     </td>
-  <td width="50%" valign="top"><a href="https://ahmedmaknoun-web.github.io/shopify-sports-store/"><img src="sports-card.svg" alt="APEX Sports - Shopify-style sports store" width="100%"></a><h3>🏃 APEX Sports — Shopify Sports Store</h3><p>A Shopify-style sports store demo with product browsing, cart, and checkout.</p><p><a href="https://ahmedmaknoun-web.github.io/shopify-sports-store/"><b>▶ Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/ahmedmaknoun-web/shopify-sports-store">Code</a></p></td></tr><tr><td width="50%" valign="top"><h3>🧠 <a href="https://github.com/ahmedmaknoun-web/ai-memory-vault-showcase">AI Memory Vault v2</a></h3><p>A Python company memory system for AI agents — persistent, organized company knowledge your AI can recall. Showcase only, no source code. Available for $350; contact maknounbas@gmail.com to purchase.</p><p><code>Python</code> <code>AI agents</code> <code>Company memory</code></p></td><td width="50%" valign="top"></td></tr></table>
+  <td width="50%" valign="top"><a href="https://ahmedmaknoun-web.github.io/shopify-sports-store/"><img src="sports-card.svg" alt="APEX Sports - Shopify-style sports store" width="100%"></a><h3>🏃 APEX Sports — Shopify Sports Store</h3><p>A Shopify-style sports store demo with product browsing, cart, and checkout.</p><p><a href="https://ahmedmaknoun-web.github.io/shopify-sports-store/"><b>▶ Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/ahmedmaknoun-web/shopify-sports-store">Code</a></p></td></tr><tr><td width="50%" valign="top"><h3>🧠 <a href="https://github.com/ahmedmaknoun-web/ai-memory-vault-showcase">AI Memory Vault v2</a></h3><p>A Python company memory system for AI agents — persistent, organized company knowledge your AI can recall. Showcase only, no source code. Contact maknounbas@gmail.com to purchase.</p><p><code>Python</code> <code>AI agents</code> <code>Company memory</code></p></td><td width="50%" valign="top"></td></tr></table>
 
 ## 💼 What I can build for you
 
