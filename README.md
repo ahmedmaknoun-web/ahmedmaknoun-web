@@ -15,6 +15,7 @@
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
   <img src="https://img.shields.io/badge/Git_·_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Git and GitHub">
   <img src="https://img.shields.io/badge/Databases-0f766e?style=for-the-badge" alt="Databases">
   <img src="https://img.shields.io/badge/AI_Systems-7c3aed?style=for-the-badge" alt="AI Systems">
